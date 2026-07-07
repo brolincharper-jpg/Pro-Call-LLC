@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Call LLC — HVAC & Electrical | Calera, AL</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0c1a2d; color: #e8ecf1; }
+        header { background: linear-gradient(135deg, #0d3b66 0%, #0c1a2d 100%); padding: 56px 32px; text-align: center; border-bottom: 4px solid #e63946; }
+        h1 { font-size: 3rem; font-weight: 800; color: #f8fafc; letter-spacing: -1px; }
+        .tagline { font-size: 1.2rem; color: #94a3b8; margin-top: 12px; }
+        .btn-group { margin-top: 28px; }
+        .btn-primary { display: inline-block; background: #e63946; color: #fff; padding: 16px 36px; border-radius: 8px; font-weight: 700; font-size: 1.1rem; text-decoration: none; margin-right: 12px; }
+        .btn-secondary { display: inline-block; background: #0d3b66; color: #e8ecf1; padding: 16px 36px; border-radius: 8px; font-weight: 600; font-size: 1.1rem; border: 1px solid #1e4a73; }
+        section { padding: 56px 32px; text-align: center; }
+        .hero h2 { font-size: 2.2rem; color: #f8fafc; margin-bottom: 16px; }
+        .hero p { font-size: 1.1rem; color: #94a3b8; max-width: 650px; margin: 0 auto 36px auto; line-height: 1.7; }
+        .stats { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; }
+        .stat-box { background: #142a42; padding: 28px 36px; border-radius: 12px; min-width: 180px; border: 1px solid #1e4a73; }
+        .stat-box .num { font-size: 2.2rem; font-weight: 800; color: #e63946; }
+        .stat-box .label { color: #94a3b8; font-size: 0.95rem; margin-top: 4px; }
+        .services { background: #142a42; }
+        .services h2 { font-size: 1.9rem; color: #f8fafc; margin-bottom: 36px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto; }
+        .card { background: #0c1a2d; padding: 32px; border-radius: 12px; border-left: 4px solid #e63946; text-align: left; }
+        .card h3 { color: #e63946; margin-bottom: 10px; font-size: 1.2rem; }
+        .card p { color: #94a3b8; font-size: 0.95rem; line-height: 1.6; }
+        .trust { background: #0c1a2d; }
+        .trust-box { background: #0d3b66; padding: 40px; border-radius: 12px; max-width: 750px; margin: 0 auto; border: 1px solid #e63946; }
+        .trust-box h3 { color: #e63946; margin-bottom: 14px; font-size: 1.4rem; }
+        .trust-box p { color: #e8ecf1; font-size: 1.05rem; line-height: 1.7; }
+        .info { background: #142a42; }
+        .info-grid { max-width: 750px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; text-align: left; }
+        .info h3 { color: #e63946; margin-bottom: 18px; font-size: 1.2rem; }
+        .info p, .info div { color: #e8ecf1; line-height: 2; }
+        .info span { color: #94a3b8; }
+        .brands { background: #0c1a2d; padding: 40px 32px; text-align: center; }
+        .brands h3 { color: #94a3b8; margin-bottom: 20px; font-size: 1rem; text-transform: uppercase; letter-spacing: 2px; }
+        .brands-list { color: #64748b; font-size: 0.95rem; }
+        footer { background: #0c1a2d; padding: 28px 32px; text-align: center; border-top: 1px solid #142a42; }
+        footer p { color: #64748b; font-size: 0.9rem; }
+        a { color: #e63946; text-decoration: none; font-weight: 600; }
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .info-grid { grid-template-columns: 1fr; }
+            .btn-group a { display: block; margin: 8px auto; max-width: 280px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PRO CALL LLC</h1>
+        <p class="tagline">Heating, Air Conditioning & Electrical — Calera, AL</p>
+        <div class="btn-group">
+            <a href="tel:2059440111" class="btn-primary">📞 (205) 944-0111</a>
+            <span class="btn-secondary">📍 3824 Co Rd 86, Calera</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>25 Years. 5-Star Service. One Call.</h2>
+        <p>Licensed HVAC and electrical contractors serving the greater Birmingham area since 1999. From emergency repairs to full system replacements, Pro Call puts your home in tip-top shape — on time, every time.</p>
+        <div class="stats">
+            <div class="stat-box"><div class="num">25+</div><div class="label">Years Experience</div></div>
+            <div class="stat-box"><div class="num">5.0★</div><div class="label">Google Rating</div></div>
+            <div class="stat-box"><div class="num">Same Day</div><div class="label">Service Available</div></div>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>What We Do</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>❄️ Heating & Air</h3>
+                <p>Repair, replacement, and installation for all makes and models. Heat pumps, central air, gas furnaces — we handle it all. Free estimates on new systems.</p>
+            </div>
+            <div class="card">
+                <h3>⚡ Electrical</h3>
+                <p>Certified technicians for any size job. Panel upgrades, wiring, lighting, and troubleshooting. All work done to code and to your satisfaction.</p>
+            </div>
+            <div class="card">
+                <h3>🌬️ Air Filtration</h3>
+                <p>HEPA, Goodman, Amana, and Fantech systems. Improve your indoor air quality 7–10x over outdoor air. Residential and commercial installation.</p>
+            </div>
+            <div class="card">
+                <h3>🔧 Maintenance Plans</h3>
+                <p>Keep your system running at peak efficiency year-round. Prevent breakdowns, extend equipment life, and lower your energy bills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust">
+        <div class="trust-box">
+            <h3>✅ Licensed, Insured & Highly Recommended</h3>
+            <p>"Mike and his crew came out and took care of our home in a few hours! Replaced my outside unit and heat pump in the attic... 10 out of 10 easily, and would recommend to EVERYONE!" — Michael Jordan, Calera</p>
+        </div>
+    </section>
+
+    <section class="info">
+        <div class="info-grid">
+            <div>
+                <h3>🕐 Hours</h3>
+                <div>Mon – Fri: <span>7:00 AM – 6:00 PM</span></div>
+                <div>Sat: <span>8:00 AM – 2:00 PM</span></div>
+                <div>Sun: <span>Emergency Service Available</span></div>
+            </div>
+            <div>
+                <h3>📍 Service Area</h3>
+                <p>3824 Co Rd 86, Calera, AL 35040<br><br>
+                Serving: Calera, Alabaster, Pelham, Helena, Montevallo, Birmingham metro<br><br>
+                <a href="tel:2059440111">(205) 944-0111</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="brands">
+        <h3>Brands We Service & Install</h3>
+        <p class="brands-list">Goodman · Amana · HEPA · Fantech · Carrier · Trane · Lennox · Rheem · And More</p>
+    </section>
+
+    <footer>
+        <p>© Pro Call LLC — Licensed HVAC & Electrical Contractor — Calera, Alabama</p>
+    </footer>
+</body>
+</html>
